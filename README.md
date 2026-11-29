@@ -14,7 +14,7 @@ The dissertation exposed the pipeline through Django. This project rebuilds the 
 
 ## Architecture
 
-![Capped Agentic CRAG architecture](https://github.com/user-attachments/assets/775ba550-2207-4ca2-8138-4ff39a660608)
+<img width="3600" height="1479" alt="Capped Agentic CRAG architecture" src="https://github.com/user-attachments/assets/b4e3a462-1245-4e18-9501-80666117f9b5" />
 
 `Count Check` is the iteration cap: once `rewrite_counts` reaches K = 2, it routes to `give_up_msg`, which returns an explicit refusal instead of looping back through `Rewrite`. The `LLM` step stands for whichever node actually produces the reply — `generate_answer` after a successful retrieval, or `Query_or_Response`'s own output when it answers without calling the retrieval tool.
 
