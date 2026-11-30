@@ -33,7 +33,7 @@ The dissertation exposed the pipeline through Django. This project rebuilds the 
 - [x] pgvector in place of Chroma: chunks and embeddings live in PostgreSQL, searched by cosine distance
 - [x] One-command start with Docker Compose: API, Ollama, model download, migrations and document ingestion
 - [x] API image published on Docker Hub (`charlie125/crag_fastapi:1.0`, linux/arm64)
-- [ ] CI with GitHub Actions to run the test suite on every push
+- [x] CI with GitHub Actions: the test suite runs against a pgvector service container on every pull request and push to `main`
 
 ## Tech stack
 
