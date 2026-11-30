@@ -2,10 +2,12 @@ name: crag-fastapi-ci
 
 on:
   push:
-    branches: [ci]
+    branches: [main]
+  pull_request:
+    branches: [main]
 
 jobs:
-  crag-fastapi-ci-pipeline:
+  build:
     runs-on: ubuntu-latest
 
     services:
